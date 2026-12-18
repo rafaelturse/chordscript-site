@@ -25,6 +25,7 @@ export function LanguageMenu({ code, page, label }: LanguageMenuProps) {
                         <a
                             href={pageHref(item, page)}
                             hrefLang={item}
+                            data-lang-choice={item}
                             lang={item}
                             aria-current={item === code ? "true" : undefined}
                             className={`flex items-center gap-2 rounded-md px-2 py-1 hover:bg-bg ${item === code ? "font-bold text-accent" : "text-ink"}`}

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { languageDetectScript } from "@/lib/languageDetect";
 import { RTL_LANGUAGES, type LanguageCode, type PageId } from "@/lib/site";
 import "@/app/globals.css";
 
@@ -12,6 +13,9 @@ type SiteShellProps = {
 export function SiteShell({ code, children }: SiteShellProps) {
     return (
         <html lang={code} dir={RTL_LANGUAGES.includes(code) ? "rtl" : "ltr"}>
+            <head>
+                <script dangerouslySetInnerHTML={{ __html: languageDetectScript() }} />
+            </head>
             <body className="flex min-h-screen flex-col overflow-x-clip bg-bg font-sans text-ink antialiased">{children}</body>
         </html>
     );
