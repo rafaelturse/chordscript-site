@@ -38,7 +38,7 @@ function Pad({ label, icon: Icon, active }: { label: string; icon: LucideIcon; a
 
 export function PedalShowcase({ chips, modes, t }: PedalShowcaseProps) {
     return (
-        <section className="mx-[calc(50%-50vw)] mt-28 overflow-hidden border-y border-line bg-[radial-gradient(ellipse_at_75%_50%,color-mix(in_oklab,var(--color-accent)_18%,transparent),transparent_60%)] py-20 sm:mt-36">
+        <section className="mx-[calc(50%-50vw)] mt-28 overflow-hidden bg-[radial-gradient(ellipse_at_75%_50%,color-mix(in_oklab,var(--color-accent)_18%,transparent),transparent_60%)] py-20 sm:mt-36">
             <div className="mx-auto grid max-w-5xl items-center gap-14 px-5 md:grid-cols-[1fr_1.1fr]">
                 <div>
                     <h2 className="mb-5 bg-gradient-to-b from-ink to-ink/60 bg-clip-text text-4xl leading-[1.1] font-extrabold tracking-tight text-transparent sm:text-5xl">

@@ -1,61 +1,7 @@
-import Image from "next/image";
-import { Smartphone, Tablet, type LucideIcon } from "lucide-react";
+import { Tablet } from "lucide-react";
+import { StoreBadge } from "@/components/StoreBadge";
 import type { Translate } from "@/lib/i18n";
-import { SITE } from "@/lib/site";
-
-type Device = {
-    id: string;
-    icon: LucideIcon;
-    name: string;
-    os: string;
-};
-
-type Store = {
-    id: string;
-    name: string;
-    badge: string;
-    width: number;
-    height: number;
-    url: string;
-    devices: Device[];
-};
-
-const STORES: Store[] = [
-    {
-        id: "app-store",
-        name: "App Store",
-        badge: "/badge-app-store.svg",
-        width: 150,
-        height: 50,
-        url: SITE.appStoreUrl,
-        devices: [
-            { id: "iphone", icon: Smartphone, name: "iPhone", os: "iOS 16.4" },
-            { id: "ipad", icon: Tablet, name: "iPad", os: "iPadOS 16.4" },
-        ],
-    },
-    {
-        id: "google-play",
-        name: "Google Play",
-        badge: "/badge-google-play.svg",
-        width: 169,
-        height: 50,
-        url: SITE.googlePlayUrl,
-        devices: [
-            {
-                id: "android-phone",
-                icon: Smartphone,
-                name: "compat.androidPhone",
-                os: "Android 7.0",
-            },
-            {
-                id: "android-tablet",
-                icon: Tablet,
-                name: "compat.androidTablet",
-                os: "Android 7.0",
-            },
-        ],
-    },
-];
+import { STORES } from "@/lib/stores";
 
 type StoreCardsProps = {
     t: Translate;
@@ -69,30 +15,10 @@ export function StoreCards({ t }: StoreCardsProps) {
                 <span aria-hidden className="absolute inset-x-12 top-1/2 h-px bg-line sm:hidden" />
                 <span aria-hidden className="absolute inset-y-10 start-1/2 hidden w-px bg-line sm:block" />
                 {STORES.map((store) => {
-                    const badge = (
-                        <Image src={store.badge} alt={store.name} width={store.width} height={store.height} />
-                    );
-
                     return (
                         <div key={store.id} className="flex flex-col items-center gap-8">
                             <div className="flex h-20 flex-col items-center justify-center gap-2">
-                                {store.url ? (
-                                    <a
-                                        href={store.url}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="transition-opacity hover:opacity-85"
-                                    >
-                                        {badge}
-                                    </a>
-                                ) : (
-                                    <>
-                                        {badge}
-                                        <span className="text-xs font-semibold tracking-wide text-accent uppercase">
-                                            {t("stores.soon")}
-                                        </span>
-                                    </>
-                                )}
+                                <StoreBadge store={store} t={t} />
                             </div>
                             <div className="grid w-full grid-cols-2 gap-4">
                                 {store.devices.map(({ id, icon: Icon, name, os }) => (

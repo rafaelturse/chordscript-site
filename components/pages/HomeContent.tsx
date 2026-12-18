@@ -3,6 +3,7 @@ import { IconCardGrid } from "@/components/IconCardGrid";
 import { OrganizeGrid } from "@/components/OrganizeGrid";
 import { PedalShowcase } from "@/components/PedalShowcase";
 import { PracticeSplit } from "@/components/PracticeSplit";
+import { StoreBadges } from "@/components/StoreBadges";
 import { StoreCards } from "@/components/StoreCards";
 import { ToolBand } from "@/components/ToolBand";
 import { NoticeList } from "@/components/NoticeList";
@@ -41,6 +42,7 @@ export function HomeContent({ code }: HomeContentProps) {
             <section>
                 <NoticeList t={t} />
             </section>
+            <StoreBadges t={t} />
             <h2 className="mt-12 mb-4 text-2xl font-bold">{t("home.featuresTitle")}</h2>
             <section>
                 <IconCardGrid items={FRONTS} t={t} />
