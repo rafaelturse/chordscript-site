@@ -16,10 +16,17 @@ type OrganizeGridProps = {
 
 export function OrganizeGrid({ title, lead, items, t }: OrganizeGridProps) {
     return (
-        <section className="mt-16">
-            <div className="mx-auto mb-12 max-w-2xl text-center">
-                <h2 className="mb-4 text-3xl leading-tight font-bold">{title}</h2>
-                <p className="text-lg text-muted">{lead}</p>
+        <section className="mt-28 sm:mt-36">
+            <div className="mx-auto mb-16 max-w-3xl text-center">
+                <span aria-hidden className="mx-auto mb-8 flex items-center justify-center gap-3">
+                    <span className="h-px w-16 bg-gradient-to-r from-transparent to-accent" />
+                    <span className="size-2 rotate-45 bg-accent shadow-[0_0_16px_var(--color-accent)]" />
+                    <span className="h-px w-16 bg-gradient-to-l from-transparent to-accent" />
+                </span>
+                <h2 className="mb-6 bg-gradient-to-b from-ink to-ink/60 bg-clip-text text-4xl leading-[1.1] font-extrabold tracking-tight text-transparent sm:text-5xl">
+                    {title}
+                </h2>
+                <p className="mx-auto max-w-2xl text-lg text-muted sm:text-xl">{lead}</p>
             </div>
             <div className="space-y-14 sm:space-y-20">
                 {items.map(({ id, icon: Icon, chips }, index) => (
