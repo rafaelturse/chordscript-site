@@ -8,7 +8,7 @@ type StoreBadgesProps = {
 
 export function StoreBadges({ t }: StoreBadgesProps) {
     return (
-        <section className="mt-10 flex flex-wrap items-start justify-center gap-6">
+        <section className="mt-[54px] flex flex-wrap items-start justify-center gap-6">
             {STORES.map((store) => (
                 <StoreBadge key={store.id} store={store} t={t} />
             ))}
