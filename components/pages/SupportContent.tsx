@@ -1,4 +1,4 @@
-import { ChevronDown, HardDrive, LifeBuoy, Mail, MessageSquareHeart, Send, Trash2, type LucideIcon } from "lucide-react";
+import { ChevronDown, Globe, HardDrive, LifeBuoy, Mail, MessageSquareHeart, Send, Trash2, type LucideIcon } from "lucide-react";
 import { AboutCard } from "@/components/AboutCard";
 import { ContactCard } from "@/components/ContactCard";
 import { InstagramIcon } from "@/components/InstagramIcon";
@@ -37,27 +37,34 @@ export function SupportContent({ code }: SupportContentProps) {
             </header>
             <AboutCard t={t} />
             <h2 className="mb-4 text-center text-xl font-bold">{t("support.contactTitle")}</h2>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {SITE.contactEmail ? (
                     <ContactCard
                         href={`mailto:${SITE.contactEmail}`}
-                        icon={<Mail aria-hidden size={24} />}
+                        icon={<Mail aria-hidden size={22} />}
                         label={t("support.email")}
                         value={SITE.contactEmail}
                     />
                 ) : null}
                 <ContactCard
                     href={SITE.instagramUrl}
-                    icon={<InstagramIcon size={24} />}
+                    icon={<InstagramIcon size={22} />}
                     label="Instagram"
                     value={SITE.instagramHandle}
                     external
                 />
                 <ContactCard
                     href={SITE.linkedinUrl}
-                    icon={<LinkedinIcon size={24} />}
+                    icon={<LinkedinIcon size={22} />}
                     label="LinkedIn"
                     value={SITE.linkedinHandle}
+                    external
+                />
+                <ContactCard
+                    href={SITE.websiteUrl}
+                    icon={<Globe aria-hidden size={22} />}
+                    label={t("support.website")}
+                    value={SITE.websiteLabel}
                     external
                 />
             </div>

@@ -7,6 +7,8 @@ export const SITE = {
     linkedinUrl: "https://www.linkedin.com/in/rafaelturse/?locale=en_US",
     linkedinHandle: "in/rafaelturse",
     ownerName: "Rafael Turse",
+    websiteUrl: "https://rafaelturse.com",
+    websiteLabel: "rafaelturse.com",
     testFlightUrl: "",
     updated: "2026-12-17",
 };

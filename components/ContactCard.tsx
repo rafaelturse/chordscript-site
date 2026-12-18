@@ -15,9 +15,9 @@ export function ContactCard({ href, icon, label, value, external }: ContactCardP
             href={href}
             target={external ? "_blank" : undefined}
             rel={external ? "noopener noreferrer" : undefined}
-            className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-5 transition-colors hover:border-accent/50"
+            className="group flex items-center gap-3 rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent/50"
         >
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent">
                 {icon}
             </span>
             <span className="min-w-0 flex-1">
