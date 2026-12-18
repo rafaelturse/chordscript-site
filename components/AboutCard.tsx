@@ -10,8 +10,10 @@ type AboutCardProps = {
 export function AboutCard({ t }: AboutCardProps) {
     return (
         <section className="mb-12">
-            <h2 className="mb-4 text-center text-xl font-bold">{t("about.title")}</h2>
-            <div className="flex flex-col items-center gap-6 rounded-2xl border border-line bg-surface p-6 sm:flex-row sm:items-center sm:p-8">
+            <div className="relative flex flex-col items-center gap-6 rounded-2xl border border-line bg-surface p-6 pt-12 sm:flex-row sm:items-center sm:p-8 sm:pt-12">
+                <h2 className="absolute end-4 top-4 text-sm font-semibold tracking-wide text-accent uppercase sm:end-6">
+                    {t("about.title")}
+                </h2>
                 <div className="relative shrink-0">
                     <span aria-hidden className="absolute -inset-2 rotate-3 rounded-3xl bg-accent/25 blur-[2px]" />
                     <Image
