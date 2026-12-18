@@ -50,9 +50,6 @@ export function OrganizeGrid({ title, lead, items, t }: OrganizeGridProps) {
                             </ul>
                         </div>
                         <div>
-                            <span className="mb-3 block text-sm font-bold tracking-widest text-accent tabular-nums">
-                                {String(index + 1).padStart(2, "0")}
-                            </span>
                             <h3 className="mb-3 text-2xl font-bold sm:text-3xl">{t(`home.${id}Title`)}</h3>
                             <p className="text-lg leading-relaxed text-muted">{t(`home.${id}Text`)}</p>
                         </div>

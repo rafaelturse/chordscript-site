@@ -1,4 +1,13 @@
 import {
+    Bluetooth,
+    BookOpenText,
+    Footprints,
+    Keyboard,
+    SkipForward,
+    Copy,
+    Library,
+    Share2,
+    UsersRound,
     ArrowDownAZ,
     BookOpen,
     Clock,
@@ -87,6 +96,26 @@ export const ORGANIZE: OrganizeItem[] = [
             { id: "automatic", icon: Clock },
             { id: "live", icon: RefreshCw },
             { id: "drive", icon: Cloud },
+        ],
+    },
+    {
+        id: "profiles",
+        icon: UsersRound,
+        chips: [
+            { id: "profileLook", icon: Palette },
+            { id: "separateLibrary", icon: Library },
+            { id: "copyContent", icon: Copy },
+            { id: "sharedProfile", icon: Share2 },
+        ],
+    },
+    {
+        id: "pedals",
+        icon: Footprints,
+        chips: [
+            { id: "anyPedal", icon: Bluetooth },
+            { id: "pageTurn", icon: BookOpenText },
+            { id: "nextSong", icon: SkipForward },
+            { id: "keyboard", icon: Keyboard },
         ],
     },
 ];

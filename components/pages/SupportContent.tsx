@@ -1,4 +1,5 @@
 import {
+    Footprints,
     Ban,
     ChevronDown,
     HardDrive,
@@ -24,6 +25,7 @@ const FAQ: { id: string; icon: LucideIcon }[] = [
     { id: "payment", icon: Wallet },
     { id: "offline", icon: WifiOff },
     { id: "privacy", icon: Lock },
+    { id: "pedals", icon: Footprints },
     { id: "feedback", icon: MessageSquareHeart },
     { id: "storage", icon: HardDrive },
     { id: "delete", icon: Trash2 },
