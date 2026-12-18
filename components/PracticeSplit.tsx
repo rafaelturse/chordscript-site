@@ -17,8 +17,8 @@ export function PracticeSplit({ title, lead, items, t }: PracticeSplitProps) {
             </div>
             <ul className="divide-y divide-line">
                 {items.map(({ id, icon: Icon }) => (
-                    <li key={id} className="flex gap-5 py-6 first:pt-0 last:pb-0">
-                        <span className="flex size-12 shrink-0 items-center justify-center rounded-xl border border-accent/40 text-accent">
+                    <li key={id} className="group flex gap-5 py-6 first:pt-0 last:pb-0">
+                        <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-accent/30 to-accent/5 text-accent ring-1 ring-accent/30 transition-shadow group-hover:shadow-[0_0_24px_-4px_var(--color-accent)]">
                             <Icon aria-hidden size={24} />
                         </span>
                         <div>

@@ -14,8 +14,8 @@ export function ToolBand({ title, items, t }: ToolBandProps) {
                 <h2 className="mb-10 text-center text-3xl font-bold">{title}</h2>
                 <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
                     {items.map(({ id, icon: Icon }) => (
-                        <article key={id} className="flex flex-col items-center text-center">
-                            <span className="mb-5 flex size-20 items-center justify-center rounded-full bg-accent/15 text-accent ring-1 ring-accent/30">
+                        <article key={id} className="group flex flex-col items-center text-center">
+                            <span className="mb-5 flex size-20 items-center justify-center rounded-full bg-gradient-to-br from-accent/30 to-accent/5 text-accent ring-1 ring-accent/30 transition-shadow group-hover:shadow-[0_0_28px_-4px_var(--color-accent)]">
                                 <Icon aria-hidden size={36} strokeWidth={1.75} />
                             </span>
                             <h3 className="mb-2 text-lg font-bold">{t(`home.${id}Title`)}</h3>
