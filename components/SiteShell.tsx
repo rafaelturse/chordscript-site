@@ -12,7 +12,7 @@ type SiteShellProps = {
 export function SiteShell({ code, children }: SiteShellProps) {
     return (
         <html lang={code} dir={RTL_LANGUAGES.includes(code) ? "rtl" : "ltr"}>
-            <body className="flex min-h-screen flex-col bg-bg font-sans text-ink antialiased">{children}</body>
+            <body className="flex min-h-screen flex-col overflow-x-clip bg-bg font-sans text-ink antialiased">{children}</body>
         </html>
     );
 }

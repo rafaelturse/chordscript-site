@@ -1,7 +1,15 @@
+import { ChevronDown, HardDrive, LifeBuoy, Mail, MessageSquareHeart, Send, Trash2, type LucideIcon } from "lucide-react";
+import { ContactCard } from "@/components/ContactCard";
+import { InstagramIcon } from "@/components/InstagramIcon";
 import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
 
-const FAQ = ["feedback", "storage", "delete", "report"];
+const FAQ: { id: string; icon: LucideIcon }[] = [
+    { id: "feedback", icon: MessageSquareHeart },
+    { id: "storage", icon: HardDrive },
+    { id: "delete", icon: Trash2 },
+    { id: "report", icon: Send },
+];
 
 type SupportContentProps = {
     code: LanguageCode;
@@ -17,32 +25,51 @@ export function SupportContent({ code }: SupportContentProps) {
     };
 
     return (
-        <article className="max-w-3xl">
-            <h1 className="mb-4 text-4xl font-bold">{t("support.title")}</h1>
-            <p className="leading-relaxed">{t("support.intro")}</p>
-            <h2 className="mt-8 mb-2 text-xl font-bold">{t("support.contactTitle")}</h2>
-            <ul className="list-disc space-y-1 ps-6">
+        <article className="mx-auto max-w-3xl">
+            <header className="mb-10 text-center">
+                <span className="mx-auto mb-6 flex size-20 items-center justify-center rounded-full bg-accent/15 text-accent ring-1 ring-accent/30">
+                    <LifeBuoy aria-hidden size={40} strokeWidth={1.75} />
+                </span>
+                <h1 className="mb-4 text-4xl font-bold sm:text-5xl">{t("support.title")}</h1>
+                <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted">{t("support.intro")}</p>
+            </header>
+            <h2 className="mb-4 text-xl font-bold">{t("support.contactTitle")}</h2>
+            <div className="grid gap-4 sm:grid-cols-2">
                 {SITE.contactEmail ? (
-                    <li>
-                        {t("support.email")}:{" "}
-                        <a href={`mailto:${SITE.contactEmail}`} className="text-accent underline">
-                            {SITE.contactEmail}
-                        </a>
-                    </li>
+                    <ContactCard
+                        href={`mailto:${SITE.contactEmail}`}
+                        icon={<Mail aria-hidden size={24} />}
+                        label={t("support.email")}
+                        value={SITE.contactEmail}
+                    />
                 ) : null}
-                <li>
-                    Instagram:{" "}
-                    <a href={SITE.instagramUrl} className="text-accent underline">
-                        {SITE.instagramHandle}
-                    </a>
-                </li>
-            </ul>
-            <h2 className="mt-8 mb-3 text-xl font-bold">{t("support.faqTitle")}</h2>
-            <div className="space-y-2.5">
-                {FAQ.map((id) => (
-                    <details key={id} className="rounded-xl border border-line bg-surface px-4 py-3">
-                        <summary className="cursor-pointer font-semibold">{t(`support.${id}Q`)}</summary>
-                        <p className="mt-2 text-muted">{answers[id] ?? t(`support.${id}A`)}</p>
+                <ContactCard
+                    href={SITE.instagramUrl}
+                    icon={<InstagramIcon size={24} />}
+                    label="Instagram"
+                    value={SITE.instagramHandle}
+                    external
+                />
+            </div>
+            <h2 className="mt-12 mb-4 text-xl font-bold">{t("support.faqTitle")}</h2>
+            <div className="space-y-3">
+                {FAQ.map(({ id, icon: Icon }) => (
+                    <details
+                        key={id}
+                        className="group rounded-2xl border border-line bg-surface transition-colors open:border-accent/40"
+                    >
+                        <summary className="flex cursor-pointer items-center gap-4 p-5">
+                            <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent">
+                                <Icon aria-hidden size={20} />
+                            </span>
+                            <span className="flex-1 font-semibold">{t(`support.${id}Q`)}</span>
+                            <ChevronDown
+                                aria-hidden
+                                size={20}
+                                className="shrink-0 text-muted transition-transform group-open:rotate-180"
+                            />
+                        </summary>
+                        <p className="px-5 pb-5 ps-[4.75rem] leading-relaxed text-muted">{answers[id] ?? t(`support.${id}A`)}</p>
                     </details>
                 ))}
             </div>

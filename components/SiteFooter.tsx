@@ -17,10 +17,10 @@ export function SiteFooter({ code }: SiteFooterProps) {
                     © {year} {SITE.name}. {t("footer.rights")}
                 </span>
                 <span className="ms-auto flex gap-4">
-                    <Link href={pageHref(code, "privacy")} className="underline hover:text-ink">
+                    <Link href={pageHref(code, "privacy")} className="hover:text-ink">
                         {t("nav.privacy")}
                     </Link>
-                    <Link href={pageHref(code, "support")} className="underline hover:text-ink">
+                    <Link href={pageHref(code, "support")} className="hover:text-ink">
                         {t("nav.support")}
                     </Link>
                 </span>

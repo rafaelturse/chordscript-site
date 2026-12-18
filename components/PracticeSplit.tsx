@@ -1,0 +1,33 @@
+import type { IconCard } from "@/components/IconCardGrid";
+import type { Translate } from "@/lib/i18n";
+
+type PracticeSplitProps = {
+    title: string;
+    lead: string;
+    items: IconCard[];
+    t: Translate;
+};
+
+export function PracticeSplit({ title, lead, items, t }: PracticeSplitProps) {
+    return (
+        <section className="mt-16 grid gap-10 lg:grid-cols-[2fr_3fr] lg:gap-16">
+            <div className="lg:sticky lg:top-8 lg:self-start">
+                <h2 className="mb-4 text-3xl leading-tight font-bold">{title}</h2>
+                <p className="text-lg text-muted">{lead}</p>
+            </div>
+            <ul className="divide-y divide-line">
+                {items.map(({ id, icon: Icon }) => (
+                    <li key={id} className="flex gap-5 py-6 first:pt-0 last:pb-0">
+                        <span className="flex size-12 shrink-0 items-center justify-center rounded-xl border border-accent/40 text-accent">
+                            <Icon aria-hidden size={24} />
+                        </span>
+                        <div>
+                            <h3 className="mb-1.5 text-lg font-bold">{t(`home.${id}Title`)}</h3>
+                            <p className="leading-relaxed text-muted">{t(`home.${id}Text`)}</p>
+                        </div>
+                    </li>
+                ))}
+            </ul>
+        </section>
+    );
+}

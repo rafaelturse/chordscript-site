@@ -4,13 +4,10 @@ import { join, resolve } from "node:path";
 
 const FILES = [
     "src/core/i18n/messages/app/onboarding.ts",
-    "src/core/i18n/messages/about/aboutFeatures.ts",
     "src/core/i18n/messages/about/terms.ts",
     "src/core/i18n/messages/common/universal.ts",
     "src/core/i18n/messages/settings/missingChordsReport.ts",
 ];
-
-const FEATURES = ["library", "playlists", "transpose", "autoScroll", "diagrams", "tuner", "metronome", "fifths", "media"];
 
 const LANGUAGE_KEYS = ["en", "ptBR", "es", "fr", "it", "de", "nl", "pl", "ro", "sv", "nb", "da", "fi", "el", "ru", "uk", "he", "ja", "ko", "zh", "tl"];
 
@@ -22,13 +19,14 @@ const KEYS = [
     "onboarding.noAdsText",
     "onboarding.noServersTitle",
     "onboarding.noServersText",
+    "onboarding.oneTimeTitle",
+    "onboarding.oneTimeText",
     "missingChordsReport.section",
     "missingChordsReport.label",
     "terms.permissionsTitle",
     "terms.permissionsBody",
     "terms.thirdTitle",
     "terms.thirdBody",
-    ...FEATURES.flatMap((id) => [`aboutFeatures.${id}.title`, `aboutFeatures.${id}.description`]),
     ...LANGUAGE_KEYS.map((code) => `languageName.${code}`),
 ];
 

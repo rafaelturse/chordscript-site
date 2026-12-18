@@ -16,7 +16,7 @@
     --ink: #1c1c1e;
     --muted: #5f6368;
     --line: #e3e3de;
-    --accent: #c2410c;
+    --accent: #0284c7;
     color-scheme: light dark;
 }
 
@@ -27,7 +27,7 @@
         --ink: #f2f2f2;
         --muted: #a1a1a6;
         --line: #2c2c30;
-        --accent: #fb923c;
+        --accent: #38bdf8;
     }
 }
 
