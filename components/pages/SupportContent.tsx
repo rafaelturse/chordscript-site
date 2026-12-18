@@ -46,7 +46,7 @@ export function SupportContent({ code }: SupportContentProps) {
     };
 
     return (
-        <article className="mx-auto max-w-3xl">
+        <article>
             <header className="mb-10 text-center">
                 <span className="mx-auto mb-6 flex size-20 items-center justify-center rounded-full bg-accent/15 text-accent ring-1 ring-accent/30">
                     <LifeBuoy aria-hidden size={40} strokeWidth={1.75} />
