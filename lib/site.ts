@@ -4,6 +4,9 @@ export const SITE = {
     contactEmail: "",
     instagramUrl: "https://www.instagram.com/chordscript/",
     instagramHandle: "@chordscript",
+    linkedinUrl: "https://www.linkedin.com/in/rafaelturse/?locale=en_US",
+    linkedinHandle: "in/rafaelturse",
+    ownerName: "Rafael Turse",
     testFlightUrl: "",
     updated: "2026-12-17",
 };

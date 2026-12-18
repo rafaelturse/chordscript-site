@@ -1,6 +1,8 @@
 import { ChevronDown, HardDrive, LifeBuoy, Mail, MessageSquareHeart, Send, Trash2, type LucideIcon } from "lucide-react";
+import { AboutCard } from "@/components/AboutCard";
 import { ContactCard } from "@/components/ContactCard";
 import { InstagramIcon } from "@/components/InstagramIcon";
+import { LinkedinIcon } from "@/components/LinkedinIcon";
 import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
 
@@ -33,7 +35,8 @@ export function SupportContent({ code }: SupportContentProps) {
                 <h1 className="mb-4 text-4xl font-bold sm:text-5xl">{t("support.title")}</h1>
                 <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted">{t("support.intro")}</p>
             </header>
-            <h2 className="mb-4 text-xl font-bold">{t("support.contactTitle")}</h2>
+            <AboutCard t={t} />
+            <h2 className="mb-4 text-center text-xl font-bold">{t("support.contactTitle")}</h2>
             <div className="grid gap-4 sm:grid-cols-2">
                 {SITE.contactEmail ? (
                     <ContactCard
@@ -50,8 +53,15 @@ export function SupportContent({ code }: SupportContentProps) {
                     value={SITE.instagramHandle}
                     external
                 />
+                <ContactCard
+                    href={SITE.linkedinUrl}
+                    icon={<LinkedinIcon size={24} />}
+                    label="LinkedIn"
+                    value={SITE.linkedinHandle}
+                    external
+                />
             </div>
-            <h2 className="mt-12 mb-4 text-xl font-bold">{t("support.faqTitle")}</h2>
+            <h2 className="mt-12 mb-4 text-center text-xl font-bold capitalize">{t("support.faqTitle")}</h2>
             <div className="space-y-3">
                 {FAQ.map(({ id, icon: Icon }) => (
                     <details
