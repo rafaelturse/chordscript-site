@@ -22,6 +22,6 @@ function pick(t){if(!t)return null;var l=String(t).toLowerCase();for(var i=0;i<C
 var saved=null;try{saved=localStorage.getItem(K)}catch(_){}
 var code=pick(saved);if(!code){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<L.length&&!code;k++){code=pick(L[k])}}
 if(!code||code===D||!P[code])return;
-location.replace("/"+P[code]+location.pathname+location.search+location.hash);
+window.__chordscriptRedirect=true;location.replace("/"+P[code]+location.pathname+location.search+location.hash);
 }catch(_){}})();`;
 }

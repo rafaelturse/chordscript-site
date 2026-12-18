@@ -12,7 +12,7 @@ export const SITE = {
     testFlightUrl: "",
     appStoreUrl: "",
     googlePlayUrl: "",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
 };
 
 export const LANGUAGE_CODES = [

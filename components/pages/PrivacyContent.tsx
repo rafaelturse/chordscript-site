@@ -3,6 +3,7 @@ import {
     CalendarDays,
     Cloud,
     ExternalLink,
+    Globe,
     KeyRound,
     RefreshCw,
     Send,
@@ -26,6 +27,7 @@ const SECTIONS: PrivacySection[] = [
     { icon: KeyRound, title: "terms.permissionsTitle", text: "terms.permissionsBody" },
     { icon: Cloud, title: "privacy.driveTitle", text: "privacy.driveBody" },
     { icon: ExternalLink, title: "terms.thirdTitle", text: "terms.thirdBody" },
+    { icon: Globe, title: "privacy.siteTitle", text: "privacy.siteBody" },
     { icon: Baby, title: "privacy.childrenTitle", text: "privacy.childrenBody" },
     { icon: RefreshCw, title: "privacy.changesTitle", text: "privacy.changesBody" },
 ];
