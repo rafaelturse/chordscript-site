@@ -17,9 +17,9 @@ export function AboutCard({ t }: AboutCardProps) {
                     <Image
                         src="/rafael-turse.jpg"
                         alt={SITE.ownerName}
-                        width={176}
-                        height={176}
-                        className="relative size-44 rounded-3xl object-cover contrast-125 grayscale ring-1 ring-accent/40"
+                        width={160}
+                        height={240}
+                        className="relative h-60 w-40 rounded-3xl object-cover contrast-125 grayscale ring-1 ring-accent/40"
                     />
                 </div>
                 <div className="text-center sm:text-start">
