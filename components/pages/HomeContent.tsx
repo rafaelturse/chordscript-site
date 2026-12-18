@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { IconCardGrid } from "@/components/IconCardGrid";
 import { PracticeSplit } from "@/components/PracticeSplit";
+import { StoreCards } from "@/components/StoreCards";
 import { ToolBand } from "@/components/ToolBand";
 import { NoticeList } from "@/components/NoticeList";
 import { FRONTS, PRACTICE, TOOLS } from "@/lib/homeSections";
@@ -44,6 +45,7 @@ export function HomeContent({ code }: HomeContentProps) {
             </section>
             <ToolBand title={t("home.toolsTitle")} items={TOOLS} t={t} />
             <PracticeSplit title={t("home.practiceTitle")} lead={t("home.practiceLead")} items={PRACTICE} t={t} />
+            <StoreCards t={t} />
         </>
     );
 }

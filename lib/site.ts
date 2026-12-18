@@ -10,6 +10,8 @@ export const SITE = {
     websiteUrl: "https://rafaelturse.com",
     websiteLabel: "rafaelturse.com",
     testFlightUrl: "",
+    appStoreUrl: "",
+    googlePlayUrl: "",
     updated: "2026-12-17",
 };
 
