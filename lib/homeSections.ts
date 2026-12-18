@@ -1,7 +1,15 @@
 import {
+    ArrowDown,
+    ArrowLeft,
+    ArrowRight,
+    ArrowUp,
+    ChevronsDown,
+    ChevronsUp,
+    CornerDownLeft,
+    Space,
+    type LucideIcon,
     Bluetooth,
     BookOpenText,
-    Footprints,
     Keyboard,
     SkipForward,
     Copy,
@@ -108,14 +116,18 @@ export const ORGANIZE: OrganizeItem[] = [
             { id: "sharedProfile", icon: Share2 },
         ],
     },
-    {
-        id: "pedals",
-        icon: Footprints,
-        chips: [
-            { id: "anyPedal", icon: Bluetooth },
-            { id: "pageTurn", icon: BookOpenText },
-            { id: "nextSong", icon: SkipForward },
-            { id: "keyboard", icon: Keyboard },
-        ],
-    },
+];
+
+export const PEDAL_CHIPS: { id: string; icon: LucideIcon }[] = [
+    { id: "anyPedal", icon: Bluetooth },
+    { id: "pageTurn", icon: BookOpenText },
+    { id: "nextSong", icon: SkipForward },
+    { id: "keyboard", icon: Keyboard },
+];
+
+export const PEDAL_MODES: [LucideIcon, LucideIcon][] = [
+    [ChevronsUp, ChevronsDown],
+    [ArrowLeft, ArrowRight],
+    [ArrowUp, ArrowDown],
+    [Space, CornerDownLeft],
 ];
