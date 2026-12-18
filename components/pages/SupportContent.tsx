@@ -36,7 +36,7 @@ export function SupportContent({ code }: SupportContentProps) {
                 <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted">{t("support.intro")}</p>
             </header>
             <AboutCard t={t} />
-            <h2 className="mb-4 text-center text-xl font-bold">{t("support.contactTitle")}</h2>
+            <h2 className="mb-4 text-start text-xl font-bold">{t("support.contactTitle")}</h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {SITE.contactEmail ? (
                     <ContactCard
