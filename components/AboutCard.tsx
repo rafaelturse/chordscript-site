@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { MapPin } from "lucide-react";
+import { Globe, MapPin } from "lucide-react";
 import type { Translate } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 
@@ -10,7 +10,7 @@ type AboutCardProps = {
 export function AboutCard({ t }: AboutCardProps) {
     return (
         <section className="mb-12">
-            <div className="relative flex flex-col items-center gap-6 rounded-2xl border border-line bg-surface p-6 pt-12 sm:flex-row sm:items-center sm:p-8 sm:pt-12">
+            <div className="relative flex flex-col items-center gap-6 rounded-2xl border border-line bg-surface p-6 py-12 sm:flex-row sm:items-center sm:p-8 sm:py-12">
                 <h2 className="absolute end-4 top-4 text-sm font-semibold tracking-wide text-accent uppercase sm:end-6">
                     {t("about.title")}
                 </h2>
@@ -32,6 +32,15 @@ export function AboutCard({ t }: AboutCardProps) {
                     </p>
                     <p className="leading-relaxed text-muted">{t("about.bio")}</p>
                 </div>
+                <a
+                    href={SITE.websiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute end-4 bottom-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition-opacity hover:opacity-80 sm:end-6"
+                >
+                    <Globe aria-hidden size={16} />
+                    {SITE.websiteLabel}
+                </a>
             </div>
         </section>
     );
