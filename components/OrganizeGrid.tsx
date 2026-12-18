@@ -28,7 +28,7 @@ export function OrganizeGrid({ title, lead, items, t }: OrganizeGridProps) {
                 </h2>
                 <p className="mx-auto max-w-2xl text-lg text-muted sm:text-xl">{lead}</p>
             </div>
-            <div className="space-y-14 sm:space-y-20">
+            <div data-reveal-sides className="space-y-14 sm:space-y-20">
                 {items.map(({ id, icon: Icon, chips }, index) => (
                     <article key={id} className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
                         <div

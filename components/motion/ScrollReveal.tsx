@@ -13,7 +13,26 @@ function tagged(element: Element, attribute: string): boolean {
     return element.hasAttribute(attribute);
 }
 
+function tagSides(root: Element) {
+    root.querySelectorAll("[data-reveal-sides] > *").forEach((row, rowIndex) => {
+        const rowBox = row.getBoundingClientRect();
+        const rowCenter = rowBox.left + rowBox.width / 2;
+
+        Array.from(row.children).forEach((element) => {
+            const box = element.getBoundingClientRect();
+            const center = box.left + box.width / 2;
+            const stacked = Math.abs(center - rowCenter) < box.width / 4;
+            const left = stacked ? rowIndex % 2 === 0 : center < rowCenter;
+
+            element.setAttribute("data-reveal", "side");
+            element.setAttribute("data-side", left ? "left" : "right");
+        });
+    });
+}
+
 function tag(root: Element) {
+    tagSides(root);
+
     root.querySelectorAll(CARD_SELECTOR).forEach((element) => {
         if (element.parentElement?.closest("[data-reveal]")) {
             return;
