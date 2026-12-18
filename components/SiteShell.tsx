@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ConsentBanner } from "@/components/consent/ConsentBanner";
+import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { analyticsHeadScript } from "@/lib/analytics";
 import { translator } from "@/lib/i18n";
 import { languageDetectScript } from "@/lib/languageDetect";
@@ -40,6 +41,7 @@ export function PageFrame({ code, page, children }: PageFrameProps) {
                 <div className="mx-auto max-w-5xl px-5">{children}</div>
             </main>
             <SiteFooter code={code} />
+            <ScrollReveal />
             <ConsentBanner
                 text={t("consent.text")}
                 accept={t("consent.accept")}
