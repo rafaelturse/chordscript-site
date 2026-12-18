@@ -1,5 +1,17 @@
 import {
+    ArrowDownAZ,
     BookOpen,
+    Clock,
+    Cloud,
+    GalleryHorizontal,
+    House,
+    Lock,
+    Palette,
+    Pin,
+    Pipette,
+    RefreshCw,
+    Tags,
+    TextSearch,
     DatabaseBackup,
     Drum,
     FileMusic,
@@ -16,6 +28,7 @@ import {
     Search,
 } from "lucide-react";
 import type { IconCard } from "@/components/IconCardGrid";
+import type { OrganizeItem } from "@/components/OrganizeGrid";
 
 export const FRONTS: IconCard[] = [
     { id: "chords", icon: Guitar },
@@ -37,9 +50,43 @@ export const PRACTICE: IconCard[] = [
     { id: "fifths", icon: Orbit },
 ];
 
-export const ORGANIZE: IconCard[] = [
-    { id: "interface", icon: PanelsTopLeft },
-    { id: "search", icon: Search },
-    { id: "playlists", icon: ListOrdered },
-    { id: "backups", icon: DatabaseBackup },
+export const ORGANIZE: OrganizeItem[] = [
+    {
+        id: "interface",
+        icon: PanelsTopLeft,
+        chips: [
+            { id: "themes", icon: Palette },
+            { id: "colors", icon: Pipette },
+            { id: "transitions", icon: GalleryHorizontal },
+            { id: "home", icon: House },
+        ],
+    },
+    {
+        id: "search",
+        icon: Search,
+        chips: [
+            { id: "content", icon: TextSearch },
+            { id: "az", icon: ArrowDownAZ },
+            { id: "byChord", icon: Guitar },
+        ],
+    },
+    {
+        id: "playlists",
+        icon: ListOrdered,
+        chips: [
+            { id: "inOrder", icon: ListOrdered },
+            { id: "colorTags", icon: Tags },
+            { id: "pinned", icon: Pin },
+        ],
+    },
+    {
+        id: "backups",
+        icon: DatabaseBackup,
+        chips: [
+            { id: "encrypted", icon: Lock },
+            { id: "automatic", icon: Clock },
+            { id: "live", icon: RefreshCw },
+            { id: "drive", icon: Cloud },
+        ],
+    },
 ];
