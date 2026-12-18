@@ -66,3 +66,27 @@ export function pageHref(code: LanguageCode, page: PageId): string {
     const slug = PAGES.find((item) => item.id === page)?.slug ?? "";
     return `/${prefix ? `${prefix}/` : ""}${slug}`;
 }
+
+export const LANGUAGE_FLAGS: Record<LanguageCode, string> = {
+    zh: "🇨🇳",
+    da: "🇩🇰",
+    de: "🇩🇪",
+    en: "🇺🇸",
+    es: "🇪🇸",
+    fr: "🇫🇷",
+    el: "🇬🇷",
+    he: "🇮🇱",
+    it: "🇮🇹",
+    ja: "🇯🇵",
+    ko: "🇰🇷",
+    nl: "🇳🇱",
+    nb: "🇳🇴",
+    pl: "🇵🇱",
+    "pt-BR": "🇧🇷",
+    ro: "🇷🇴",
+    ru: "🇷🇺",
+    fi: "🇫🇮",
+    sv: "🇸🇪",
+    tl: "🇵🇭",
+    uk: "🇺🇦",
+};
