@@ -1,4 +1,17 @@
-import { ChevronDown, HardDrive, LifeBuoy, Mail, MessageSquareHeart, Send, Trash2, type LucideIcon } from "lucide-react";
+import {
+    Ban,
+    ChevronDown,
+    HardDrive,
+    LifeBuoy,
+    Lock,
+    Mail,
+    MessageSquareHeart,
+    Send,
+    Trash2,
+    Wallet,
+    WifiOff,
+    type LucideIcon,
+} from "lucide-react";
 import { AboutCard } from "@/components/AboutCard";
 import { ContactCard } from "@/components/ContactCard";
 import { InstagramIcon } from "@/components/InstagramIcon";
@@ -7,6 +20,10 @@ import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
 
 const FAQ: { id: string; icon: LucideIcon }[] = [
+    { id: "ads", icon: Ban },
+    { id: "payment", icon: Wallet },
+    { id: "offline", icon: WifiOff },
+    { id: "privacy", icon: Lock },
     { id: "feedback", icon: MessageSquareHeart },
     { id: "storage", icon: HardDrive },
     { id: "delete", icon: Trash2 },
@@ -79,7 +96,9 @@ export function SupportContent({ code }: SupportContentProps) {
                                 className="shrink-0 text-muted transition-transform group-open:rotate-180"
                             />
                         </summary>
-                        <p className="px-5 pb-5 ps-[4.75rem] leading-relaxed text-muted">{answers[id] ?? t(`support.${id}A`)}</p>
+                        <p className="px-5 pb-5 ps-[4.75rem] leading-relaxed text-muted">
+                            {answers[id] ?? t(`support.${id}A`)}
+                        </p>
                     </details>
                 ))}
             </div>
