@@ -43,12 +43,12 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                 <div data-reveal-sides className="mb-12">
                     <div>
                         <Image
-                            src="/instruments.webp"
+                            src="/band.webp"
                             alt={t("home.bandImage")}
                             width={1800}
-                            height={752}
+                            height={746}
                             loading="lazy"
-                            className="h-auto w-full"
+                            className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_93%,transparent)]"
                         />
                     </div>
                 </div>
