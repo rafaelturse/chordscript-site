@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BandShowcase } from "@/components/BandShowcase";
 import { IconCardGrid } from "@/components/IconCardGrid";
 import { OrganizeGrid } from "@/components/OrganizeGrid";
 import { PedalShowcase } from "@/components/PedalShowcase";
@@ -7,7 +8,7 @@ import { StoreBadges } from "@/components/StoreBadges";
 import { StoreCards } from "@/components/StoreCards";
 import { ToolBand } from "@/components/ToolBand";
 import { NoticeList } from "@/components/NoticeList";
-import { FRONTS, ORGANIZE, PEDAL_CHIPS, PEDAL_MODES, PRACTICE, TOOLS } from "@/lib/homeSections";
+import { BAND, BAND_HIGHLIGHT, FRONTS, ORGANIZE, PEDAL_CHIPS, PEDAL_MODES, PRACTICE, TOOLS } from "@/lib/homeSections";
 import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
 
@@ -50,6 +51,7 @@ export function HomeContent({ code }: HomeContentProps) {
             <ToolBand title={t("home.toolsTitle")} items={TOOLS} t={t} />
             <PracticeSplit title={t("home.practiceTitle")} lead={t("home.practiceLead")} items={PRACTICE} t={t} />
             <PedalShowcase chips={PEDAL_CHIPS} modes={PEDAL_MODES} t={t} />
+            <BandShowcase items={BAND} highlight={BAND_HIGHLIGHT} t={t} />
             <OrganizeGrid title={t("home.organizeTitle")} lead={t("home.organizeLead")} items={ORGANIZE} t={t} />
             <StoreCards t={t} />
         </>
