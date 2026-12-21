@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "npx serve out -l 3003",
     "sync": "node scripts/sync.mts ../chordscript",
+    "sync:logo": "node scripts/syncLogo.mts ../chordscript",
     "lint": "eslint"
   },
   "dependencies": {

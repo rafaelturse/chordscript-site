@@ -3,7 +3,6 @@ import {
     Ban,
     ChevronDown,
     HardDrive,
-    LifeBuoy,
     Lock,
     Mail,
     MessageSquareHeart,
@@ -16,6 +15,7 @@ import {
 import { AboutCard } from "@/components/AboutCard";
 import { ContactCard } from "@/components/ContactCard";
 import { InstagramIcon } from "@/components/InstagramIcon";
+import { AnimatedLogo } from "@/components/logo/AnimatedLogo";
 import { LinkedinIcon } from "@/components/LinkedinIcon";
 import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
@@ -48,9 +48,7 @@ export function SupportContent({ code }: SupportContentProps) {
     return (
         <article>
             <header className="mb-10 text-center">
-                <span className="mx-auto mb-6 flex size-20 items-center justify-center rounded-full bg-accent/15 text-accent ring-1 ring-accent/30">
-                    <LifeBuoy aria-hidden size={40} strokeWidth={1.75} />
-                </span>
+                <AnimatedLogo label={SITE.name} className="mx-auto mb-6 block size-36" />
                 <h1 className="mb-4 text-4xl font-bold sm:text-5xl">{t("support.title")}</h1>
                 <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted">{t("support.intro")}</p>
             </header>

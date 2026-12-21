@@ -38,6 +38,7 @@ Open [http://localhost:3003](http://localhost:3003).
 | `npm run build` | Generates the static site in `out/`                                |
 | `npm run lint`  | Runs ESLint                                                        |
 | `npm run sync`  | Copies the translated texts from the app repository (`../chordscript`) |
+| `npm run sync:logo` | Copies the animated logo's geometry and motion from the app repository |
 
 ## Structure
 
@@ -57,6 +58,7 @@ lib/
   metadata.ts       Titles, canonical URLs and hreflang alternates
 public/             Icons and CNAME
 scripts/sync.mts    Reads the app texts
+scripts/syncLogo.mts  Reads the app logo into components/logo/motion (never edit those files by hand)
 ```
 
 ## Texts and translations

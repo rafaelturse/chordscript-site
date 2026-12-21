@@ -17,6 +17,9 @@
     --muted: #5f6368;
     --line: #e3e3de;
     --accent: #0284c7;
+    --logo-disc: #1c1c1e;
+    --logo-letters: #fafaf7;
+    --logo-neon: #38bdf8;
     color-scheme: light dark;
 }
 
@@ -28,6 +31,8 @@
         --muted: #a1a1a6;
         --line: #2c2c30;
         --accent: #38bdf8;
+        --logo-disc: #1c1c1f;
+        --logo-letters: #f2f2f2;
     }
 }
 
