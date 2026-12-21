@@ -12,6 +12,7 @@ const FILES = [
     "logoGeometry",
     "neonPower",
     "peakSnap",
+    "pulsePhase",
     "pulseWave",
     "randomNoise",
     "ringMotion",
@@ -23,9 +24,7 @@ const FILES = [
 const appRoot = resolve(process.argv[2] ?? "../chordscript");
 
 for (const file of FILES) {
-    const source = readFileSync(join(appRoot, SOURCE, `${file}.ts`), "utf8")
-        .replace(/^ *"worklet";\n\n?/gm, "")
-        .replace('"./pulsePhase"', '"../electronicPhase"');
+    const source = readFileSync(join(appRoot, SOURCE, `${file}.ts`), "utf8").replace(/^ *"worklet";\n\n?/gm, "");
 
     writeFileSync(new URL(`../components/logo/motion/${file}.ts`, import.meta.url), source);
 }

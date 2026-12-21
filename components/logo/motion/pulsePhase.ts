@@ -1,4 +1,4 @@
-import { randomNoise } from "./motion/randomNoise";
+import { randomNoise } from "./randomNoise";
 
 type Section = {
     kind: "groove" | "breakdown" | "build" | "drop";
