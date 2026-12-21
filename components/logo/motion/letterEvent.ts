@@ -1,5 +1,5 @@
 import { LOGO_LETTERS } from "./logoGeometry";
-import { phaseAt } from "./pulsePhase";
+import { phaseAt } from "../electronicPhase";
 import { randomNoise } from "./randomNoise";
 
 export const LETTER_CHANNELS = [0, 1];

@@ -1,4 +1,4 @@
-import { waveLevel } from "./pulsePhase";
+import { waveLevel } from "../electronicPhase";
 import { randomNoise } from "./randomNoise";
 
 const IGNITION_SECONDS = 0.07;

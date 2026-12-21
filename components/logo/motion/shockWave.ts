@@ -1,5 +1,5 @@
 import { LOGO_DISC, PULSE_BASELINE } from "./logoGeometry";
-import { phaseAt } from "./pulsePhase";
+import { phaseAt } from "../electronicPhase";
 import { randomNoise } from "./randomNoise";
 import { strikeCharge } from "./strike";
 

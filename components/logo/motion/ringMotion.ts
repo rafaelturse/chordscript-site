@@ -1,6 +1,6 @@
 import { LOGO_DISC } from "./logoGeometry";
 import { SNAP_ATTACK_SECONDS, snapEvent } from "./peakSnap";
-import { BAR_SECONDS, phaseAt } from "./pulsePhase";
+import { BAR_SECONDS, phaseAt } from "../electronicPhase";
 
 export type RingState = {
     radius: number;

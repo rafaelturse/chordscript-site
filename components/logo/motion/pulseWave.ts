@@ -1,6 +1,6 @@
 import { PULSE_BASELINE, PULSE_POINTS } from "./logoGeometry";
 import { peakSnap, rimOffset } from "./peakSnap";
-import { waveLevel } from "./pulsePhase";
+import { waveLevel } from "../electronicPhase";
 import { strikePeak } from "./strike";
 
 export type PulseWave = {

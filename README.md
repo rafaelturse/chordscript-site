@@ -59,6 +59,7 @@ lib/
 public/             Icons and CNAME
 scripts/sync.mts    Reads the app texts
 scripts/syncLogo.mts  Reads the app logo into components/logo/motion (never edit those files by hand)
+components/logo/electronicPhase.ts  The rhythm of the wave on the site: a 126 BPM electronic track (groove, breakdown, build, drop); the app has its own
 ```
 
 ## Texts and translations
