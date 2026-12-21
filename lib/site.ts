@@ -1,7 +1,7 @@
 export const SITE = {
     name: "ChordScript",
     domain: "chordscript.app",
-    contactEmail: "",
+    contactEmail: "chordscript.admin@gmail.com",
     instagramUrl: "https://www.instagram.com/chordscript/",
     instagramHandle: "@chordscript",
     linkedinUrl: "https://www.linkedin.com/in/rafaelturse/?locale=en_US",
