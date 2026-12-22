@@ -5,6 +5,7 @@ import { OrganizeGrid } from "@/components/OrganizeGrid";
 import { PedalShowcase } from "@/components/PedalShowcase";
 import { PracticeSplit } from "@/components/PracticeSplit";
 import { StoreBadges } from "@/components/StoreBadges";
+import { StoryBlock } from "@/components/StoryBlock";
 import { StoreCards } from "@/components/StoreCards";
 import { ToolBand } from "@/components/ToolBand";
 import { NoticeList } from "@/components/NoticeList";
@@ -48,8 +49,18 @@ export function HomeContent({ code }: HomeContentProps) {
             <section>
                 <IconCardGrid items={FRONTS} lead={FRONTS_LEAD} t={t} />
             </section>
+            <StoryBlock
+                eyebrow={t("home.storyEyebrow")}
+                title={t("home.storyTitle")}
+                paragraphs={[t("home.storyText1"), t("home.storyText2")]}
+            />
             <ToolBand title={t("home.toolsTitle")} items={TOOLS} t={t} />
             <PracticeSplit title={t("home.practiceTitle")} lead={t("home.practiceLead")} items={PRACTICE} t={t} />
+            <StoryBlock
+                eyebrow={t("home.missionEyebrow")}
+                title={t("home.missionTitle")}
+                paragraphs={[t("home.missionText1"), t("home.missionText2")]}
+            />
             <PedalShowcase chips={PEDAL_CHIPS} modes={PEDAL_MODES} t={t} />
             <BandShowcase items={BAND} highlight={BAND_HIGHLIGHT} t={t} />
             <OrganizeGrid title={t("home.organizeTitle")} lead={t("home.organizeLead")} items={ORGANIZE} t={t} />
