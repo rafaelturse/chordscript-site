@@ -49,11 +49,13 @@ import {
 import type { IconCard } from "@/components/IconCardGrid";
 import type { OrganizeItem } from "@/components/OrganizeGrid";
 
+export const FRONTS_LEAD = 2;
+
 export const FRONTS: IconCard[] = [
     { id: "chords", icon: Guitar },
+    { id: "sheets", icon: FileMusic },
     { id: "lyrics", icon: MicVocal },
     { id: "tabs", icon: ListMusic },
-    { id: "sheets", icon: FileMusic },
     { id: "records", icon: Mic },
 ];
 

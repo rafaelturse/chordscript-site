@@ -10,7 +10,7 @@ type FeatureCardProps = {
 
 export function FeatureCard({ icon: Icon, title, text, children }: FeatureCardProps) {
     return (
-        <article className="relative overflow-hidden rounded-2xl border border-line bg-surface p-7 transition-colors hover:border-accent/50">
+        <article className="relative w-full overflow-hidden rounded-2xl border border-line bg-surface p-7 transition-colors hover:border-accent/50">
             <Icon
                 aria-hidden
                 size={150}
