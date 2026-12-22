@@ -15,8 +15,10 @@ type IconCardGridProps = {
 export function IconCardGrid({ items, t }: IconCardGridProps) {
     return (
         <div className="grid gap-5 sm:grid-cols-2">
-            {items.map(({ id, icon }) => (
-                <FeatureCard key={id} icon={icon} title={t(`home.${id}Title`)} text={t(`home.${id}Text`)} />
+            {items.map(({ id, icon }, index) => (
+                <div key={id} className={items.length % 2 === 1 && index === items.length - 1 ? "sm:col-span-2" : undefined}>
+                    <FeatureCard icon={icon} title={t(`home.${id}Title`)} text={t(`home.${id}Text`)} />
+                </div>
             ))}
         </div>
     );
