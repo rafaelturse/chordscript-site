@@ -13,7 +13,7 @@ export function StoryBlock({ eyebrow, title, paragraphs }: StoryBlockProps) {
             />
             <div className="relative mx-auto max-w-3xl">
                 <p className="mb-4 text-sm font-semibold tracking-[0.2em] text-accent uppercase">{eyebrow}</p>
-                <h2 className="mb-6 text-3xl leading-tight font-bold sm:text-4xl">{title}</h2>
+                <h2 className="mb-6 text-3xl leading-tight font-bold whitespace-pre-line sm:text-4xl">{title}</h2>
                 {paragraphs.map((text) => (
                     <p key={text} className="mt-4 text-lg leading-relaxed text-muted">
                         {text}
