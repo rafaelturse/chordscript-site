@@ -1,11 +1,14 @@
 "use client";
 
-import { useId } from "react";
+import { useEffect, useId } from "react";
 import { LOGO_LAYERS } from "./logoLayers";
 import { LogoShape } from "./LogoShape";
 import { LOGO_DISC, LOGO_VIEW_BOX } from "./motion/logoGeometry";
 import { useLogoFlip } from "./useLogoFlip";
 import { useLogoMotion } from "./useLogoMotion";
+
+const AUTO_MIN_MS = 10000;
+const AUTO_MAX_MS = 20000;
 
 type AnimatedLogoProps = {
     label: string;
@@ -21,6 +24,22 @@ export function AnimatedLogo({ label, className }: AnimatedLogoProps) {
         flip();
         strike();
     };
+
+    useEffect(() => {
+        let timer: ReturnType<typeof setTimeout>;
+
+        const schedule = () => {
+            timer = setTimeout(() => {
+                flip();
+                strike();
+                schedule();
+            }, AUTO_MIN_MS + Math.random() * (AUTO_MAX_MS - AUTO_MIN_MS));
+        };
+
+        schedule();
+
+        return () => clearTimeout(timer);
+    }, [flip, strike]);
 
     return (
         <button type="button" onClick={press} aria-label={label} className={`cursor-pointer rounded-full ${className ?? ""}`}>
