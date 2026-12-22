@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Globe, MapPin } from "lucide-react";
+import { Globe, MapPin, Zap } from "lucide-react";
 import type { Translate } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 
@@ -24,6 +24,12 @@ export function AboutCard({ t }: AboutCardProps) {
                             height={240}
                             className="relative h-60 w-40 rounded-3xl object-cover contrast-125 grayscale ring-1 ring-accent/40"
                         />
+                        <span
+                            aria-hidden
+                            className="absolute -end-3 -bottom-3 flex size-12 items-center justify-center rounded-full bg-accent text-white shadow-[0_0_24px_-2px_var(--color-accent)] ring-4 ring-surface"
+                        >
+                            <Zap size={24} fill="currentColor" strokeWidth={1.5} />
+                        </span>
                     </div>
                     <a
                         href={SITE.websiteUrl}
