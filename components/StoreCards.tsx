@@ -15,32 +15,36 @@ export function StoreCards({ t }: StoreCardsProps) {
   return (
     <section className="mt-12">
       <h2 className="mb-4 text-2xl font-bold">{t("stores.title")}</h2>
-      <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-6 sm:p-8 md:pb-44">
+      <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-6 sm:p-8">
         <div
           aria-hidden
           dir="ltr"
           className="pointer-events-none absolute inset-0 hidden md:block"
         >
-          <DeviceFrame
-            kind="tablet"
-            screen={SCREENS.score}
-            className="absolute -top-36 -right-16 w-[250px] rotate-[-10deg]"
-          />
-          <DeviceFrame
-            kind="phone"
-            screen={SCREENS.interfacePhone}
-            className="absolute -top-20 right-48 w-[96px] rotate-[8deg]"
-          />
-          <DeviceFrame
-            kind="android-tablet"
-            screen={SCREENS.song}
-            className="absolute -bottom-52 -left-16 w-[250px] rotate-[-10deg]"
-          />
-          <DeviceFrame
-            kind="android-phone"
-            screen={SCREENS.songPhone}
-            className="absolute -bottom-28 left-48 w-[96px] rotate-[8deg]"
-          />
+          <div className="absolute inset-y-0 right-0 w-[40%] opacity-45 [mask-image:linear-gradient(to_left,black_35%,transparent)]">
+            <DeviceFrame
+              kind="tablet"
+              screen={SCREENS.score}
+              className="absolute -top-36 -right-16 w-[250px] rotate-[-10deg]"
+            />
+            <DeviceFrame
+              kind="phone"
+              screen={SCREENS.interfacePhone}
+              className="absolute -top-20 right-48 w-[96px] rotate-[8deg]"
+            />
+          </div>
+          <div className="absolute inset-y-0 left-0 w-[40%] opacity-45 [mask-image:linear-gradient(to_right,black_35%,transparent)]">
+            <DeviceFrame
+              kind="android-tablet"
+              screen={SCREENS.song}
+              className="absolute -bottom-24 -left-16 w-[250px] rotate-[-10deg]"
+            />
+            <DeviceFrame
+              kind="android-phone"
+              screen={SCREENS.songPhone}
+              className="absolute -bottom-16 left-48 w-[96px] rotate-[8deg]"
+            />
+          </div>
         </div>
         <div className="relative">
           <div className="mb-10 flex flex-col items-center gap-3">
