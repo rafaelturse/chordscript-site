@@ -24,12 +24,13 @@ export function AboutCard({ t }: AboutCardProps) {
                             height={240}
                             className="relative h-60 w-40 rounded-3xl object-cover contrast-125 grayscale ring-1 ring-accent/40"
                         />
-                        <span
+                        <Zap
                             aria-hidden
-                            className="absolute -end-2 -bottom-2 flex size-8 items-center justify-center rounded-full bg-accent text-white shadow-[0_0_16px_-2px_var(--color-accent)] ring-[3px] ring-surface"
-                        >
-                            <Zap size={16} fill="currentColor" strokeWidth={1.5} />
-                        </span>
+                            size={22}
+                            fill="currentColor"
+                            strokeWidth={1.5}
+                            className="absolute end-2.5 bottom-2.5 text-accent drop-shadow-[0_0_6px_var(--color-accent)]"
+                        />
                     </div>
                     <a
                         href={SITE.websiteUrl}
