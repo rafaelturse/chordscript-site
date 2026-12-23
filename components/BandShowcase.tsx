@@ -1,5 +1,7 @@
 import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
+import { DeviceFrame } from "@/components/devices/DeviceFrame";
+import { SCREENS } from "@/components/devices/screens";
 import type { Translate } from "@/lib/i18n";
 
 export type BandItem = {
@@ -28,14 +30,19 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                     </p>
                 </div>
                 <div data-reveal-sides className="mb-12">
-                    <div>
+                    <div className="relative">
+                        <DeviceFrame
+                            kind="tablet"
+                            screen={SCREENS.score}
+                            className="absolute top-[-6%] left-[5%] w-[30%] -rotate-3"
+                        />
                         <Image
                             src="/band.webp"
                             alt={t("home.bandImage")}
                             width={1800}
                             height={746}
                             loading="lazy"
-                            className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_93%,transparent)]"
+                            className="relative h-auto w-full [mask-image:linear-gradient(to_bottom,black_93%,transparent)]"
                         />
                     </div>
                 </div>
@@ -49,10 +56,13 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                             </div>
                         ))}
                     </div>
-                    <div className="rounded-2xl border border-accent/60 bg-gradient-to-br from-accent/30 to-accent/5 p-6 shadow-[0_0_60px_-16px_var(--color-accent)] sm:p-8">
+                    <div className="relative overflow-hidden rounded-2xl border border-accent/60 bg-gradient-to-br from-accent/30 to-accent/5 p-6 pb-0 shadow-[0_0_60px_-16px_var(--color-accent)] sm:p-8 sm:pb-0">
                         <HighlightIcon aria-hidden size={40} className="mb-4 text-accent" />
                         <h3 className="mb-3 text-3xl font-extrabold">{t(`band.${highlight.id}Title`)}</h3>
                         <p className="text-lg leading-relaxed">{t(`band.${highlight.id}Text`)}</p>
+                        <div aria-hidden dir="ltr" className="mt-8 -mb-[46%] px-[6%]">
+                            <DeviceFrame kind="tablet" screen={SCREENS.rhythmTablet} className="w-full" />
+                        </div>
                     </div>
                 </div>
             </div>

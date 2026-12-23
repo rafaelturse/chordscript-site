@@ -15,7 +15,7 @@ export function StoreCards({ t }: StoreCardsProps) {
   return (
     <section className="mt-12">
       <h2 className="mb-4 text-2xl font-bold">{t("stores.title")}</h2>
-      <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-6 sm:p-8">
+      <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-6 sm:p-8 md:pb-44">
         <div
           aria-hidden
           dir="ltr"
@@ -34,12 +34,12 @@ export function StoreCards({ t }: StoreCardsProps) {
           <DeviceFrame
             kind="android-tablet"
             screen={SCREENS.song}
-            className="absolute -top-36 -left-16 w-[250px] rotate-[10deg]"
+            className="absolute -bottom-52 -left-16 w-[250px] rotate-[-10deg]"
           />
           <DeviceFrame
             kind="android-phone"
             screen={SCREENS.songPhone}
-            className="absolute -top-20 left-48 w-[96px] rotate-[-8deg]"
+            className="absolute -bottom-28 left-48 w-[96px] rotate-[8deg]"
           />
         </div>
         <div className="relative">
