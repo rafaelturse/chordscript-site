@@ -28,12 +28,12 @@ export function StoreCards({ t }: StoreCardsProps) {
           />
           <DeviceFrame
             kind="phone"
-            screen={SCREENS.interfacePhone}
+            screen={SCREENS.homeLightPhone}
             className="absolute -top-16 right-44 w-[110px] rotate-[8deg]"
           />
           <DeviceFrame
             kind="android-phone"
-            screen={SCREENS.songPhone}
+            screen={SCREENS.playlistsPhone}
             className="absolute -top-24 -left-6 w-[130px] rotate-[16deg] opacity-90"
           />
           <DeviceFrame

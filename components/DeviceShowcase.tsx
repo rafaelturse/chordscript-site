@@ -22,7 +22,7 @@ export function DeviceShowcase() {
                 />
                 <DeviceFrame
                     kind="phone"
-                    screen={SCREENS.home}
+                    screen={SCREENS.homeLightPhone}
                     className="absolute top-[46cqw] left-[5cqw] w-[19cqw]"
                 />
                 <Pencil className="top-[20cqw] left-[90cqw] rotate-[6deg]" />

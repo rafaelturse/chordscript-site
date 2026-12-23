@@ -91,9 +91,9 @@ export function HomeContent({ code }: HomeContentProps) {
                 lead={t("home.organizeLead")}
                 items={ORGANIZE}
                 shots={{
-                    interface: { back: SCREENS.interfaceTablet, front: SCREENS.interfacePhone, backKind: "tablet" },
-                    search: { back: SCREENS.searchTablet, front: SCREENS.searchPhone, backKind: "tablet" },
-                    playlists: { back: SCREENS.playlistsTablet, front: SCREENS.playlistsPhone, backKind: "tablet" },
+                    interface: { back: SCREENS.song, front: SCREENS.homeLightPhone, backKind: "tablet" },
+                    search: { back: SCREENS.dictionaryTablet, front: SCREENS.searchPhone, backKind: "tablet" },
+                    playlists: { back: SCREENS.homeTablet, front: SCREENS.playlistsPhone, backKind: "tablet" },
                     backups: { back: SCREENS.settingsPhone, front: SCREENS.backupsPhone, backKind: "phone" },
                     profiles: { back: SCREENS.homeLightPhone, front: SCREENS.interfacePhone, backKind: "phone" },
                 }}

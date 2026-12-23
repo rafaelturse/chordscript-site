@@ -29,4 +29,6 @@ export const SCREENS = {
     settingsPhone: phone("settings-phone"),
     songPhone: phone("song-phone"),
     homeLightPhone: phone("home-light-phone"),
+    dictionaryTablet: tablet("dictionary-tablet"),
+    homeTablet: tablet("home-tablet"),
 } satisfies Record<string, Screen>;
