@@ -110,3 +110,58 @@ main,
         transform: none;
     }
 }
+
+@keyframes pedal-scroll {
+    0%,
+    4% {
+        transform: translate3d(0, 0, 0);
+    }
+    10%,
+    29% {
+        transform: translate3d(0, -14%, 0);
+    }
+    35%,
+    54% {
+        transform: translate3d(0, -28%, 0);
+    }
+    60%,
+    79% {
+        transform: translate3d(0, -42%, 0);
+    }
+    86%,
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes pedal-press {
+    0%,
+    4%,
+    25%,
+    29%,
+    50%,
+    54%,
+    75%,
+    79%,
+    100% {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+    2%,
+    27%,
+    52%,
+    77% {
+        transform: scale(0.95);
+        filter: brightness(1.35);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .pedal-scroll {
+        animation: pedal-scroll 9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    .pedal-press {
+        animation: pedal-press 9s ease-in-out infinite;
+    }
+}
