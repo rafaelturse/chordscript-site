@@ -194,3 +194,23 @@ main,
         animation: pedal-press 12s ease-in-out infinite;
     }
 }
+
+@keyframes band-pages {
+    0%,
+    40% {
+        transform: translate3d(0, 0, 0);
+    }
+    50%,
+    90% {
+        transform: translate3d(-33.3333%, 0, 0);
+    }
+    100% {
+        transform: translate3d(-66.6667%, 0, 0);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .band-pages {
+        animation: band-pages 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+}

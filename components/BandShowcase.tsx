@@ -4,6 +4,8 @@ import { DeviceFrame } from "@/components/devices/DeviceFrame";
 import { SCREENS } from "@/components/devices/screens";
 import type { Translate } from "@/lib/i18n";
 
+const BAND_PAGES = ["/screens/band-page-1.webp", "/screens/band-page-2.webp", "/screens/band-page-1.webp"];
+
 export type BandItem = {
     id: string;
     icon: LucideIcon;
@@ -35,7 +37,21 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                             kind="tablet"
                             screen={SCREENS.score}
                             className="absolute top-[-6%] left-[5%] w-[30%] -rotate-3"
-                        />
+                        >
+                            <div className="band-pages flex h-full w-[300%]">
+                                {BAND_PAGES.map((src, index) => (
+                                    <img
+                                        key={index}
+                                        src={src}
+                                        width={1032}
+                                        height={1376}
+                                        alt=""
+                                        loading="lazy"
+                                        className="block h-full w-1/3 object-cover"
+                                    />
+                                ))}
+                            </div>
+                        </DeviceFrame>
                         <Image
                             src="/band.webp"
                             alt={t("home.bandImage")}

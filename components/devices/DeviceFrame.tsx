@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Screen } from "@/components/devices/screens";
 
 type DeviceKind = "tablet" | "phone" | "android-tablet" | "android-phone";
@@ -6,6 +7,7 @@ type DeviceFrameProps = {
     kind: DeviceKind;
     screen: Screen;
     className?: string;
+    children?: ReactNode;
 };
 
 const EDGE =
@@ -24,7 +26,7 @@ const SHAPES: Record<DeviceKind, { frame: string; screen: string }> = {
     },
 };
 
-export function DeviceFrame({ kind, screen, className = "" }: DeviceFrameProps) {
+export function DeviceFrame({ kind, screen, className = "", children }: DeviceFrameProps) {
     const shape = SHAPES[kind];
 
     return (
@@ -39,6 +41,9 @@ export function DeviceFrame({ kind, screen, className = "" }: DeviceFrameProps) 
                         loading="lazy"
                         className={`block h-auto w-full ${shape.screen}`}
                     />
+                    {children ? (
+                        <div className={`absolute inset-0 overflow-hidden ${shape.screen}`}>{children}</div>
+                    ) : null}
                     {kind === "phone" ? (
                         <span className="absolute top-[4.6cqw] left-1/2 h-[8cqw] w-[28cqw] -translate-x-1/2 rounded-full bg-black" />
                     ) : null}
