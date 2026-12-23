@@ -214,3 +214,22 @@ main,
         animation: band-pages 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
     }
 }
+
+@keyframes store-wall {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .store-wall-row {
+        animation: store-wall 90s linear infinite;
+    }
+
+    .store-wall-reverse {
+        animation-direction: reverse;
+    }
+}
