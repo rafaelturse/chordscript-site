@@ -1,4 +1,5 @@
 import {
+    ScrollText,
     ArrowDown,
     ArrowDownAZ,
     ArrowLeft,
@@ -125,6 +126,7 @@ export const ORGANIZE: OrganizeItem[] = [
 
 export const PEDAL_CHIPS: { id: string; icon: LucideIcon }[] = [
     { id: "anyPedal", icon: Bluetooth },
+    { id: "scrollChart", icon: ScrollText },
     { id: "pageTurn", icon: BookOpenText },
     { id: "nextSong", icon: SkipForward },
     { id: "keyboard", icon: Keyboard },
