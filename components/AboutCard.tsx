@@ -26,9 +26,9 @@ export function AboutCard({ t }: AboutCardProps) {
                         />
                         <span
                             aria-hidden
-                            className="absolute -end-3 -bottom-3 flex size-12 items-center justify-center rounded-full bg-accent text-white shadow-[0_0_24px_-2px_var(--color-accent)] ring-4 ring-surface"
+                            className="absolute -end-2 -bottom-2 flex size-8 items-center justify-center rounded-full bg-accent text-white shadow-[0_0_16px_-2px_var(--color-accent)] ring-[3px] ring-surface"
                         >
-                            <Zap size={24} fill="currentColor" strokeWidth={1.5} />
+                            <Zap size={16} fill="currentColor" strokeWidth={1.5} />
                         </span>
                     </div>
                     <a
