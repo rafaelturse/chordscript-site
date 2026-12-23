@@ -110,17 +110,15 @@ const steadyLayers: LogoLayer[] = STEADY_LETTERS.flatMap((letter) =>
     }))
 );
 
-const faultLayers = repeat<LogoLayer>(2, (channel) =>
-    LETTER_BLOOM.map(({ width, opacity }) => ({
-        key: `fault-${channel}-${width}`,
-        tag: "path",
-        fixed: stroked(NEON, width),
-        update: ({ faults }) => {
-            const { letter, power } = faults[channel];
-
-            return { "stroke-opacity": opacity * power, d: letter < 0 ? "M0 0" : LOGO_LETTERS[letter].path };
-        },
-    }))
+const sparkLayers: LogoLayer[] = LOGO_LETTERS.flatMap((letter, index) =>
+    STEADY_LETTERS.includes(index)
+        ? []
+        : LETTER_BLOOM.map(({ width, opacity }) => ({
+              key: `spark-${index}-${width}`,
+              tag: "path" as const,
+              fixed: { ...stroked(NEON, width), d: letter.path },
+              update: ({ letters }: LogoFrame) => ({ "stroke-opacity": opacity * letters[index].spark }),
+          }))
 );
 
 const echoLayers: LogoLayer[] = ECHO.map(({ opacity }, index) => ({
@@ -169,7 +167,7 @@ const plainWave: LogoLayer = {
 export const LOGO_LAYERS: LogoLayer[] = [
     ...letterLayers,
     ...steadyLayers,
-    ...faultLayers,
+    ...sparkLayers,
     ...repeat(4, (index) => ringLayers(`beat-${index}`, BEAT_BOOST, (frame) => frame.beatRings[index])),
     ...repeat(4, (index) => ringLayers(`snap-${index}`, 1, (frame) => frame.snapRings[index])),
     ...repeat(5, (index) => ringLayers(`strike-${index}`, RING_BOOST, (frame) => frame.strikeRings[index])),
