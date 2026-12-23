@@ -9,6 +9,7 @@ import { StoryBlock } from "@/components/StoryBlock";
 import { StoreCards } from "@/components/StoreCards";
 import { ToolBand } from "@/components/ToolBand";
 import { NoticeList } from "@/components/NoticeList";
+import { DeviceShowcase } from "@/components/DeviceShowcase";
 import { BAND, BAND_HIGHLIGHT, FRONTS, FRONTS_LEAD, ORGANIZE, PEDAL_CHIPS, PEDAL_MODES, PRACTICE, TOOLS } from "@/lib/homeSections";
 import { translator } from "@/lib/i18n";
 import { SITE, type LanguageCode } from "@/lib/site";
@@ -41,8 +42,11 @@ export function HomeContent({ code }: HomeContentProps) {
                     </a>
                 ) : null}
             </section>
-            <section>
-                <NoticeList t={t} />
+            <section className="mx-[calc(50%-50vw)] px-5">
+                <div className="mx-auto grid max-w-5xl items-center gap-12 md:grid-cols-[1fr_1.15fr]">
+                    <NoticeList t={t} />
+                    <DeviceShowcase />
+                </div>
             </section>
             <StoreBadges t={t} />
             <h2 className="mt-12 mb-4 text-2xl font-bold">{t("home.featuresTitle")}</h2>
