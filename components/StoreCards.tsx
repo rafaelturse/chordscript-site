@@ -24,24 +24,23 @@ export function StoreCards({ t }: StoreCardsProps) {
           <DeviceFrame
             kind="tablet"
             screen={SCREENS.score}
-            className="absolute -top-28 -right-20 w-[300px] rotate-[-14deg] opacity-90"
+            className="absolute -top-36 -right-16 w-[250px] rotate-[-10deg]"
           />
           <DeviceFrame
             kind="phone"
             screen={SCREENS.interfacePhone}
-            className="absolute -top-16 right-44 w-[110px] rotate-[8deg]"
-          />
-          <DeviceFrame
-            kind="android-phone"
-            screen={SCREENS.songPhone}
-            className="absolute -top-24 -left-6 w-[130px] rotate-[16deg] opacity-90"
+            className="absolute -top-20 right-48 w-[96px] rotate-[8deg]"
           />
           <DeviceFrame
             kind="android-tablet"
             screen={SCREENS.song}
-            className="absolute top-10 -left-40 w-[240px] rotate-[-8deg] opacity-80"
+            className="absolute -top-36 -left-16 w-[250px] rotate-[10deg]"
           />
-          <span className="absolute inset-0 bg-[radial-gradient(ellipse_55%_70%_at_50%_55%,var(--color-surface)_55%,transparent_100%)]" />
+          <DeviceFrame
+            kind="android-phone"
+            screen={SCREENS.songPhone}
+            className="absolute -top-20 left-48 w-[96px] rotate-[-8deg]"
+          />
         </div>
         <div className="relative">
           <div className="mb-10 flex flex-col items-center gap-3">
