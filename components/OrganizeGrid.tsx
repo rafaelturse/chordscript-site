@@ -1,4 +1,5 @@
 import type { LucideIcon } from "lucide-react";
+import { DevicePair, type PairShots } from "@/components/devices/DevicePair";
 import type { Translate } from "@/lib/i18n";
 
 export type OrganizeItem = {
@@ -11,10 +12,11 @@ type OrganizeGridProps = {
     title: string;
     lead: string;
     items: OrganizeItem[];
+    shots?: Record<string, PairShots>;
     t: Translate;
 };
 
-export function OrganizeGrid({ title, lead, items, t }: OrganizeGridProps) {
+export function OrganizeGrid({ title, lead, items, shots, t }: OrganizeGridProps) {
     return (
         <section className="mt-28 sm:mt-36">
             <div className="mx-auto mb-16 max-w-3xl text-center">
@@ -32,9 +34,16 @@ export function OrganizeGrid({ title, lead, items, t }: OrganizeGridProps) {
                 {items.map(({ id, icon: Icon, chips }, index) => (
                     <article key={id} className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
                         <div
-                            className={`relative flex aspect-[4/3] flex-col items-center justify-center gap-6 overflow-hidden rounded-3xl border border-line bg-[radial-gradient(circle_at_50%_35%,color-mix(in_oklab,var(--color-accent)_22%,transparent),transparent_65%)] p-6 ${index % 2 === 1 ? "md:order-2" : ""}`}
+                            className={`relative flex ${shots?.[id] ? "pt-10 pb-8" : "aspect-[4/3]"} flex-col items-center justify-center gap-6 overflow-hidden rounded-3xl border border-line bg-[radial-gradient(circle_at_50%_35%,color-mix(in_oklab,var(--color-accent)_22%,transparent),transparent_65%)] p-6 ${index % 2 === 1 ? "md:order-2" : ""}`}
                         >
-                            <span className="flex size-24 items-center justify-center rounded-[28px] bg-gradient-to-br from-accent/35 to-accent/5 text-accent shadow-[0_0_48px_-12px_var(--color-accent)] ring-1 ring-accent/40">
+                            {shots?.[id] ? (
+                                <div className="w-[92%]">
+                                    <DevicePair {...shots[id]} />
+                                </div>
+                            ) : null}
+                            <span
+                                className={`${shots?.[id] ? "hidden " : ""}flex size-24 items-center justify-center rounded-[28px] bg-gradient-to-br from-accent/35 to-accent/5 text-accent shadow-[0_0_48px_-12px_var(--color-accent)] ring-1 ring-accent/40`}
+                            >
                                 <Icon aria-hidden size={48} strokeWidth={1.5} />
                             </span>
                             <ul className="flex max-w-sm flex-wrap justify-center gap-2">

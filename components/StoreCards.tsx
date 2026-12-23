@@ -1,9 +1,32 @@
 import Image from "next/image";
-import { Tablet } from "lucide-react";
 import { StoreBadge } from "@/components/StoreBadge";
+import { DeviceFrame } from "@/components/devices/DeviceFrame";
+import { SCREENS, type Screen } from "@/components/devices/screens";
 import type { Translate } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { STORES } from "@/lib/stores";
+
+const DEVICE_LOOK: Record<
+  string,
+  {
+    kind: "phone" | "tablet" | "android-phone" | "android-tablet";
+    screen: Screen;
+    width: string;
+  }
+> = {
+  iphone: { kind: "phone", screen: SCREENS.interfacePhone, width: "w-[66px]" },
+  ipad: { kind: "tablet", screen: SCREENS.song, width: "w-[108px]" },
+  "android-phone": {
+    kind: "android-phone",
+    screen: SCREENS.songPhone,
+    width: "w-[66px]",
+  },
+  "android-tablet": {
+    kind: "android-tablet",
+    screen: SCREENS.score,
+    width: "w-[108px]",
+  },
+};
 
 type StoreCardsProps = {
   t: Translate;
@@ -40,17 +63,19 @@ export function StoreCards({ t }: StoreCardsProps) {
                   <StoreBadge store={store} t={t} />
                 </div>
                 <div className="grid w-full grid-cols-2 gap-4">
-                  {store.devices.map(({ id, icon: Icon, name, os }) => (
+                  {store.devices.map(({ id, name, os }) => (
                     <div
                       key={id}
                       className="flex flex-col items-center text-center"
                     >
-                      <span className="mb-3 flex h-11 items-end">
-                        <Icon
-                          aria-hidden
-                          size={Icon === Tablet ? 44 : 40}
-                          strokeWidth={1.5}
-                          className="text-accent"
+                      <span
+                        aria-hidden
+                        className="mb-4 flex h-[150px] items-end"
+                      >
+                        <DeviceFrame
+                          kind={DEVICE_LOOK[id].kind}
+                          screen={DEVICE_LOOK[id].screen}
+                          className={DEVICE_LOOK[id].width}
                         />
                       </span>
                       <span className="font-semibold">
