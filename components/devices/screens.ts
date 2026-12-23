@@ -33,4 +33,6 @@ export const SCREENS = {
     homeTablet: tablet("home-tablet"),
     rhythmTablet: tablet("rhythm-tablet"),
     backupsLightPhone: phone("backups-light-phone"),
+    scorePhone: phone("score-phone"),
+    chordsPhone: phone("chords-phone"),
 } satisfies Record<string, Screen>;

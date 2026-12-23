@@ -1,8 +1,13 @@
 import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 import { DeviceFrame } from "@/components/devices/DeviceFrame";
-import { SCREENS } from "@/components/devices/screens";
+import { SCREENS, type Screen } from "@/components/devices/screens";
 import type { Translate } from "@/lib/i18n";
+
+const ITEM_PHONES: Record<string, Screen> = {
+    harmony: SCREENS.chordsPhone,
+    melody: SCREENS.scorePhone,
+};
 
 const BAND_PAGES = ["/screens/band-page-1.webp", "/screens/band-page-2.webp", "/screens/band-page-1.webp"];
 
@@ -65,10 +70,20 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                 <div className="grid gap-4 md:grid-cols-2">
                     <div className="grid gap-4">
                         {items.map(({ id, icon: Icon }) => (
-                            <div key={id} className="rounded-2xl border border-line bg-surface/80 p-6">
+                            <div
+                                key={id}
+                                className="relative min-h-52 overflow-hidden rounded-2xl border border-line bg-surface/80 p-6"
+                            >
+                                {ITEM_PHONES[id] ? (
+                                    <DeviceFrame
+                                        kind="phone"
+                                        screen={ITEM_PHONES[id]}
+                                        className="pointer-events-none absolute top-8 right-6 w-[30%] rotate-[6deg]"
+                                    />
+                                ) : null}
                                 <Icon aria-hidden size={26} className="mb-4 text-accent" />
-                                <h3 className="mb-2 text-xl font-bold">{t(`band.${id}Title`)}</h3>
-                                <p className="leading-relaxed text-muted">{t(`band.${id}Text`)}</p>
+                                <h3 className="relative mb-2 max-w-[62%] text-xl font-bold">{t(`band.${id}Title`)}</h3>
+                                <p className="relative max-w-[62%] leading-relaxed text-muted">{t(`band.${id}Text`)}</p>
                             </div>
                         ))}
                     </div>
