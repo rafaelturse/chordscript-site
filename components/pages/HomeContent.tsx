@@ -94,7 +94,7 @@ export function HomeContent({ code }: HomeContentProps) {
                     interface: { back: SCREENS.song, front: SCREENS.homeLightPhone, backKind: "tablet" },
                     search: { back: SCREENS.dictionaryTablet, front: SCREENS.searchPhone, backKind: "tablet" },
                     playlists: { back: SCREENS.homeTablet, front: SCREENS.playlistsPhone, backKind: "tablet" },
-                    backups: { back: SCREENS.settingsPhone, front: SCREENS.backupsPhone, backKind: "phone" },
+                    backups: { back: SCREENS.settingsPhone, front: SCREENS.backupsLightPhone, backKind: "phone" },
                     profiles: { back: SCREENS.homeLightPhone, front: SCREENS.interfacePhone, backKind: "phone" },
                 }}
                 t={t}

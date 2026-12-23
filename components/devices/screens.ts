@@ -32,4 +32,5 @@ export const SCREENS = {
     dictionaryTablet: tablet("dictionary-tablet"),
     homeTablet: tablet("home-tablet"),
     rhythmTablet: tablet("rhythm-tablet"),
+    backupsLightPhone: phone("backups-light-phone"),
 } satisfies Record<string, Screen>;
