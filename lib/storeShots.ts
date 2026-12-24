@@ -15,4 +15,5 @@ export const STORE_SHOTS = {
     dictionary: { src: "/store/dictionary.webp", width: 900, height: 1041 },
     scales: { src: "/store/scales.webp", width: 900, height: 1041 },
     loops: { src: "/store/loops.webp", width: 900, height: 1041 },
+    strumming: { src: "/store/strumming.webp", width: 900, height: 1041 },
 } satisfies Record<string, StoreShot>;

@@ -76,7 +76,7 @@ export function HomeContent({ code }: HomeContentProps) {
                 title={t("home.practiceTitle")}
                 lead={t("home.practiceLead")}
                 items={PRACTICE}
-                shots={[STORE_SHOTS.dictionary, STORE_SHOTS.fifths, STORE_SHOTS.scales]}
+                shots={[STORE_SHOTS.dictionary, STORE_SHOTS.fifths, STORE_SHOTS.scales, STORE_SHOTS.strumming]}
                 t={t}
             />
             <StoryBlock

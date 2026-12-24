@@ -1,5 +1,5 @@
 import type { IconCard } from "@/components/IconCardGrid";
-import { ShotFan } from "@/components/ShotFan";
+import { ShotDiamond } from "@/components/ShotDiamond";
 import type { Translate } from "@/lib/i18n";
 import type { StoreShot } from "@/lib/storeShots";
 
@@ -7,7 +7,7 @@ type PracticeSplitProps = {
     title: string;
     lead: string;
     items: IconCard[];
-    shots?: [StoreShot, StoreShot, StoreShot];
+    shots?: [StoreShot, StoreShot, StoreShot, StoreShot];
     t: Translate;
 };
 
@@ -19,7 +19,7 @@ export function PracticeSplit({ title, lead, items, shots, t }: PracticeSplitPro
                 <p className="text-lg text-muted">{lead}</p>
             </div>
             <div className={shots ? "grid items-center gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-12" : ""}>
-                {shots ? <ShotFan shots={shots} emphasis="sides" className="lg:-ml-6" /> : null}
+                {shots ? <ShotDiamond shots={shots} className="mx-auto w-full max-w-xl lg:-ml-6" /> : null}
                 <ul className="divide-y divide-line">
                     {items.map(({ id, icon: Icon }) => (
                         <li key={id} className="group flex gap-5 py-6 first:pt-0 last:pb-0">
