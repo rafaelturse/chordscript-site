@@ -5,7 +5,7 @@ export type StoreShot = {
 };
 
 export const STORE_SHOTS = {
-    song: { src: "/store/song.webp", width: 900, height: 1021 },
+    song: { src: "/store/song.webp", width: 900, height: 1041 },
     score: { src: "/store/score.webp", width: 900, height: 1041 },
     home: { src: "/store/home.webp", width: 900, height: 1041 },
     sequencer: { src: "/store/sequencer.webp", width: 900, height: 1041 },
