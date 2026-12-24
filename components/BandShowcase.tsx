@@ -41,6 +41,25 @@ export function BandShowcase({ items, highlight, t }: BandShowcaseProps) {
                         <DeviceFrame
                             kind="tablet"
                             screen={SCREENS.score}
+                            className="absolute top-[-6%] left-[5%] w-[30%] -rotate-3"
+                        >
+                            <div className="band-pages flex h-full w-[300%]">
+                                {BAND_PAGES.map((src, index) => (
+                                    <img
+                                        key={index}
+                                        src={src}
+                                        width={1032}
+                                        height={1376}
+                                        alt=""
+                                        loading="lazy"
+                                        className="block h-full w-1/3 object-cover"
+                                    />
+                                ))}
+                            </div>
+                        </DeviceFrame>
+                        <DeviceFrame
+                            kind="tablet"
+                            screen={SCREENS.score}
                             className="absolute top-[-1.5%] left-[71.5%] w-[13%] rotate-[0.5deg]"
                         >
                             <div className="band-pages flex h-full w-[300%]">
