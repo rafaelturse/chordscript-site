@@ -1,6 +1,7 @@
 import {
     ScrollText,
     ArrowDown,
+    ArrowDownUp,
     ArrowDownAZ,
     ArrowLeft,
     ArrowRight,
@@ -71,6 +72,7 @@ export const PRACTICE: IconCard[] = [
     { id: "dictionary", icon: BookOpen },
     { id: "scales", icon: Music2 },
     { id: "fifths", icon: Orbit },
+    { id: "strumming", icon: ArrowDownUp },
 ];
 
 export const ORGANIZE: OrganizeItem[] = [
