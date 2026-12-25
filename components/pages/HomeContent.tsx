@@ -14,7 +14,6 @@ import {
     BAND,
     BAND_HIGHLIGHT,
     FRONTS,
-    FRONTS_LEAD,
     ORGANIZE,
     PEDAL_CHIPS,
     PEDAL_MODES,
@@ -63,7 +62,7 @@ export function HomeContent({ code }: HomeContentProps) {
             <StoreBadges t={t} />
             <h2 className="mt-12 mb-4 text-2xl font-bold">{t("home.featuresTitle")}</h2>
             <section>
-                <IconCardGrid items={FRONTS} lead={FRONTS_LEAD} t={t} />
+                <IconCardGrid items={FRONTS} t={t} />
             </section>
             <StoryBlock
                 eyebrow={t("home.storyEyebrow")}
