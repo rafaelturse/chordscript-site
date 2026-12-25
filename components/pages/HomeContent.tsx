@@ -92,9 +92,9 @@ export function HomeContent({ code }: HomeContentProps) {
                 items={ORGANIZE}
                 shots={{
                     interface: { back: SCREENS.song, front: SCREENS.homeLightPhone, backKind: "tablet" },
-                    search: { back: SCREENS.dictionaryTablet, front: SCREENS.searchPhone, backKind: "tablet" },
-                    playlists: { back: SCREENS.homeTablet, front: SCREENS.playlistsPhone, backKind: "tablet" },
-                    backups: { back: SCREENS.settingsPhone, front: SCREENS.backupsLightPhone, backKind: "phone" },
+                    search: { back: SCREENS.searchResultsTablet, front: SCREENS.searchResultsPhone, backKind: "tablet" },
+                    playlists: { back: SCREENS.playlistsDarkTablet, front: SCREENS.playlistsPhone, backKind: "tablet" },
+                    backups: { back: SCREENS.localFilesPhone, front: SCREENS.backupsLightPhone, backKind: "phone" },
                     profiles: { back: SCREENS.homeLightPhone, front: SCREENS.interfacePhone, backKind: "phone" },
                 }}
                 t={t}
