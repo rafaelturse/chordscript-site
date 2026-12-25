@@ -28,7 +28,6 @@ import {
     ListOrdered,
     Lock,
     Metronome,
-    Mic,
     MicVocal,
     Music,
     Music2,
@@ -58,7 +57,6 @@ export const FRONTS: IconCard[] = [
     { id: "sheets", icon: FileMusic },
     { id: "lyrics", icon: MicVocal },
     { id: "tabs", icon: ListMusic },
-    { id: "records", icon: Mic },
 ];
 
 export const TOOLS: IconCard[] = [
